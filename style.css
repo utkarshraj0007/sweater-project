@@ -1,0 +1,104 @@
+/* @font-face {
+    font-family: yara;
+    src: url(./HelveticaNowDisplay-Regular.ttf);
+} */
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    color: #111;
+}
+
+#nav{
+    padding: 30px 70px;
+}
+
+#nav a{
+    color: #111;
+    margin-right: 30px;
+    text-decoration: none;
+    
+}
+
+#main>h1{
+    font-size: 240px;
+    padding-left: 30px;
+    font-weight: 150;
+}
+
+#btmleft{
+    position: absolute;
+    bottom: 15%;
+    left: 3%;
+    width: 250px;
+}
+
+#btmleft h3 {
+    font-size:20px ;
+}
+#btmleft p {
+    font-size: 12px;
+    margin-top: 6px;
+}
+    
+
+
+#btmleft h4{
+     margin-top: 30px;
+     font-size: 17px;
+}
+
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px 35px;
+    font-size: 10px;
+}
+
+#bottombar a {
+    color: #111;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#main>img{
+    height: 180px;
+    position: absolute;
+}
+
+#main #first {
+    height: 200px;
+    top: 41%;
+    left: 54%;
+}
+
+#main #second {
+    height: 150px; ;
+    top: 42%;
+    left: 40%;
+}
+
+#main #third {
+    height: 110px;
+    left:33% ;
+}
+
+ 
